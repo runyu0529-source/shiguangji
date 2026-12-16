@@ -1,4 +1,4 @@
-const CACHE = "shiguangji-v3";
+const CACHE = "shiguangji-v4";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
